@@ -111,3 +111,14 @@ function editPost(id) {
 
     editPostId = id
 }
+// Check that the script loaded
+console.log("Blog app loaded successfully")
+
+// Show all current posts
+console.log("Current posts:", posts)
+
+// Check what is stored in localStorage
+console.log(
+    "Posts in localStorage:",
+    JSON.parse(localStorage.getItem("posts"))
+)
